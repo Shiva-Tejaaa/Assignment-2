@@ -1,0 +1,36 @@
+1)Object oriented programming is a programming based on the concept of objects, which contains data and methods.
+->It makes code resusable, modular and easier to maintain.
+The four main principles of oop are:
+->Encapsulation- Wrapping variables and methods into a single unit called class.
+->Abstraction- Hiding implementation details and showing only essential features.
+->Inheritance- One class acquiring properties and methods of another class using extends keyword. Promotes code reusability.
+->Polymorphism- Ability of an object to take many forms. Implemented through method overloading and method overriding.
+
+2)Java code is compiled into bytecode by the Java compiler.
+->The bytecode is not specific to any machine; it can run on any device that has a Java Virtual Machine.
+
+3)JVM:
+A virtual machine that runs Java bytecode.
+Converts bytecode into machine code.
+Provides memory management and security.
+
+JRE:
+Provides the environment to run Java programs.
+Contains JVM + libraries + class files.
+Does not have development tools.
+
+JDK:
+Full package for Java development.
+Contains JRE + JVM + development tools.
+Needed to write, compile and run Java programs.
+
+4)class Main{
+public static void main(String[]args){
+System.out.print("SHIVA TEJA");
+}}
+
+5)public - Access modifier, makes main accessible to JVM from anywhere.
+static - JVM can call main without creating an object of the class.
+void - Method doesn’t return any value.
+main - Method name recognized by JVM as the starting point.
+String[] args - Command-line arguments passed to the program.
